@@ -51,3 +51,6 @@ automatically_update_urls_on_dev = true
 url = "https://verdict-product-reviews.vercel.app"
 subpath = "judgeme-reviews"
 prefix = "apps"
+
+[network_access]
+allowed_sources = [ "https://verdict-product-reviews.vercel.app" ]
